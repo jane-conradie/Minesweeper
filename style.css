@@ -1,0 +1,63 @@
+.container {
+    width: 500px;
+}
+
+.grid {
+    height: 400px;
+    width: 400px;
+
+    display: flex;
+    flex-wrap: wrap;
+
+    background-color: #dcd6bc;
+    margin: 20px 0 20px 50px;
+    border: 10px solid #dcd6bc;
+}
+
+div {
+    font-size: 25px;
+    text-align: center;
+    font-family: "Roboto", monospace;
+}
+
+.square {
+    width: 40px;
+    height: 40px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    box-sizing: border-box;
+
+    border: 5px solid;
+    border-color: #f5f3eb #bab7a9 #bab7a9 #fff9db;
+}
+
+.valid {
+
+}
+
+.bomb {
+    background-color: red;
+}
+
+.checked {
+    border: 2px solid #9c998d;
+}
+
+.zero {
+    color: rgb(128, 255, 0);
+}
+
+.one {
+    color: rgb(255, 234, 0);
+}
+
+.two {
+    color: rgb(255, 140, 0);
+}
+
+.three {
+    color: rgb(255, 0, 0);
+}
