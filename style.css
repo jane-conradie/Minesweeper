@@ -34,14 +34,6 @@ div {
     border-color: #f5f3eb #bab7a9 #bab7a9 #fff9db;
 }
 
-.valid {
-
-}
-
-.bomb {
-    background-color: red;
-}
-
 .checked {
     border: 2px solid #9c998d;
 }
